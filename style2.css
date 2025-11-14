@@ -1,0 +1,187 @@
+/* Paleta de Cores */
+:root {
+    --cor-primaria: #9370DB; /* Roxo */
+    --cor-secundaria: #CCCCCC; /* Cinza Claro */
+    --cor-fundo: #000000; /* Preto, conforme solicitado */
+    --cor-texto-claro: #FFFFFF;
+    --cor-texto-escuro: #333333;
+}
+
+/* Estilos Gerais */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto-claro);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1, h2 {
+    color: var(--cor-primaria);
+    border-bottom: 2px solid var(--cor-primaria);
+    padding-bottom: 5px;
+}
+
+/* Header e Footer */
+header, footer {
+    background-color: #111111; /* Um preto um pouco mais suave para contraste */
+    color: var(--cor-texto-claro);
+    padding: 10px 0;
+    border-bottom: 1px solid var(--cor-primaria);
+}
+
+header table, footer table {
+    border: none !important; /* Remove as bordas da tabela de layout */
+}
+
+header h1 {
+    border-bottom: none;
+    margin-bottom: 5px;
+}
+
+header p {
+    margin-top: 0;
+    color: var(--cor-secundaria);
+}
+
+nav a {
+    color: var(--cor-secundaria);
+    text-decoration: none;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--cor-primaria);
+}
+
+footer {
+    text-align: center;
+    border-top: 1px solid var(--cor-primaria);
+    border-bottom: none;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 5px 0;
+    color: var(--cor-secundaria);
+}
+
+/* Formulários e Botões */
+section {
+    margin-bottom: 30px;
+    padding: 15px;
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+input[type="text"], input[type="number"], select {
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid var(--cor-primaria);
+    border-radius: 4px;
+    background-color: #333333;
+    color: var(--cor-texto-claro);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-claro);
+    border: none;
+    padding: 10px 15px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #7B68EE; /* Um roxo um pouco mais claro */
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Tabela de Produtos */
+#tabela-grupos {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+    background-color: #222222;
+    border: 1px solid var(--cor-primaria);
+}
+
+#tabela-grupos th, #tabela-grupos td {
+    border: 1px solid #444444;
+    padding: 12px;
+    text-align: left;
+}
+
+#tabela-grupos th {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-claro);
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+#tabela-grupos tr:nth-child(even) {
+    background-color: #2a2a2a;
+}
+
+#tabela-grupos tr:hover {
+    background-color: #3a3a3a;
+}
+
+/* Efeito Hover na Imagem (Zoom) */
+#tabela-grupos img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+#tabela-grupos img:hover {
+    transform: scale(1.5); /* Aumenta a imagem em 50% */
+    box-shadow: 0 0 15px var(--cor-primaria);
+    z-index: 10; /* Garante que a imagem aumentada fique por cima de outros elementos */
+}
+
+/* Estilos para a seção de Aumentar Preços (que usa tabela para layout) */
+section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+section table td {
+    padding: 5px;
+    vertical-align: top;
+}
+
+section table input, section table button {
+    width: 95%;
+}
+
+/* Estilos para a linha horizontal */
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), var(--cor-primaria), rgba(0, 0, 0, 0));
+    margin: 20px 0;
+}

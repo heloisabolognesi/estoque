@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Controle de Estoque - Grupos de Produtos</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <header>
+    <table width="100%" cellpadding="20" border="1">
+      <tr>
+        <td>
+          <h1>Sistema de Controle de Estoque</h1>
+          <p>Gerenciamento Inteligente de Produtos e Inventário</p>
+        </td>
+        <td align="right">
+          <nav>
+            <a href="#home">Início</a> |
+            <a href="#produtos">Produtos</a> |
+            <a href="#relatorios">Relatórios</a> |
+            <a href="#configuracoes">Configurações</a>
+          </nav>
+        </td>
+      </tr>
+    </table>
+  </header>
+
+  <main>
+    <br>
+    
+    <section>
+      <h2>Aumentar Preços</h2>
+      <br>
+      
+      <table>
+        <tr>
+          <td>
+            <label for="precos">Preços (separados por vírgula):</label>
+            <input id="precos" type="text" placeholder="10, 20, 30">
+          </td>
+          <td>
+            <label for="porcentagem">Acréscimo (%):</label>
+            <input id="porcentagem" type="number" placeholder="10">
+          </td>
+          <td>
+            <button id="btnAtualizar">Aplicar Aumento</button>
+          </td>
+        </tr>
+      </table>
+      
+      <br>
+      
+      <p id="resultado"></p>
+    </section>
+    
+    <hr>
+    <br>
+    
+    <section>
+      <h2>Cadastro de Grupo de Produtos</h2>
+      <br>
+      
+      <div>
+        <label for="quantidade-exibida"><strong>Quantidade de itens exibidos:</strong></label>
+        <select id="quantidade-exibida">
+          <option value="5">5</option>
+          <option value="10">10</option>
+          <option value="20">20</option>
+        </select>
+      </div>
+
+      <section>
+  <h2>Adicionar Novo Produto</h2>
+  <br>
+
+  <table border="0" cellpadding="5">
+    <tr>
+      <td>
+        <label for="novo-nome"><strong>Nome:</strong></label><br>
+        <input id="novo-nome" type="text" placeholder="Ex.: Notebook">
+      </td>
+
+      <td>
+        <label for="novo-preco"><strong>Preço:</strong></label><br>
+        <input id="novo-preco" type="number" placeholder="Ex.: 1500">
+      </td>
+
+      <td>
+        <label for="novo-qtd"><strong>Quantidade:</strong></label><br>
+        <input id="novo-qtd" type="number" placeholder="Ex.: 10">
+      </td>
+
+      <td>
+        <label for="novo-img"><strong>Imagem (URL):</strong></label><br>
+        <input id="novo-img" type="text" placeholder="https://imagem.com/foto.jpg">
+      </td>
+
+      <td>
+        <br>
+        <button id="btnAddProduto">Cadastrar Produto</button>
+      </td>
+    </tr>
+  </table>
+
+  <br><hr><br>
+</section>
+
+      <br>
+
+      <table id="tabela-grupos" border="1" cellpadding="10" cellspacing="0" width="100%">
+        <thead>
+          <tr>
+            <th>Imagem</th>
+            <th>Nome do Produto</th>
+            <th>Status</th>
+            <th>Quantidade em Estoque</th>
+            <th>Preço Unitário</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td align="center">
+              <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=100&h=100&fit=crop" alt="Monitor" width="80" height="80">
+            </td>
+            <td><strong>Monitor</strong></td>
+            <td>Ativo</td>
+            <td align="center">10 unidades</td>
+            <td align="right">R$ 150,00</td>
+            <td align="center">
+              <button>Adicionar</button>
+              <button>Excluir</button>
+            </td>
+          </tr>
+          <tr>
+            <td align="center">
+              <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=100&h=100&fit=crop" alt="Teclado" width="80" height="80">
+            </td>
+            <td><strong>Teclado</strong></td>
+            <td>Ativo</td>
+            <td align="center">15 unidades</td>
+            <td align="right">R$ 100,00</td>
+            <td align="center">
+              <button>Adicionar</button>
+              <button>Excluir</button>
+            </td>
+          </tr>
+          <tr>
+            <td align="center">
+              <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=100&h=100&fit=crop" alt="Mouse" width="80" height="80">
+            </td>
+            <td><strong>Mouse</strong></td>
+            <td>Ativo</td>
+            <td align="center">4 unidades</td>
+            <td align="right">R$ 70,00</td>
+            <td align="center">
+              <button>Adicionar</button>
+              <button>Excluir</button>
+            </td>
+          </tr>
+          <tr>
+            <td align="center">
+              <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=100&h=100&fit=crop" alt="Placa mãe" width="80" height="80">
+            </td>
+            <td><strong>Placa Mãe</strong></td>
+            <td>Ativo</td>
+            <td align="center">9 unidades</td>
+            <td align="right">R$ 200,00</td>
+            <td align="center">
+              <button>Adicionar</button>
+              <button>Excluir</button>
+            </td>
+          </tr>
+          <tr>
+            <td align="center">
+              <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=100&h=100&fit=crop" alt="Celular" width="80" height="80">
+            </td>
+            <td><strong>Celulares</strong></td>
+            <td>Ativo</td>
+            <td align="center">20 unidades</td>
+            <td align="right">R$ 1.000,00</td>
+            <td align="center">
+              <button>Adicionar</button>
+              <button>Excluir</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <br>
+      <button id="operacao">Aplicar Operações</button>
+    </section>
+    <br><br>
+  </main>
+
+  <footer>
+    <hr>
+    <table width="100%" cellpadding="20" border="1">
+      <tr>
+        <td align="center">
+          <p><strong>Sistema de Controle de Estoque - 2025</strong></p>
+          <p>Todos os direitos reservados | Desenvolvido para otimizar sua gestão</p>
+          <p>Email: contato@estoque.com | Telefone: (11) 1234-5678 | Endereço: São Paulo, SP - Brasil</p>
+          <p><small>Versão 1.0.0 | Última atualização: Novembro 2025</small></p>
+        </td>
+      </tr>
+    </table>
+  </footer>
+  
+  <script src="script.js"></script>
+</body>
+</html>

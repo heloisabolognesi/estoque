@@ -1,0 +1,305 @@
+/* ======================================
+   PALETA DE CORES
+   ====================================== */
+:root {
+  --roxo: #A855F7;
+  --preto: #1F2937;
+  --cinza-claro: #E5E7EB;
+  --fundo-preto: #0F172A;
+  --texto-claro: #F3F4F6;
+  --borda: #374151;
+}
+
+/* ======================================
+   RESET E ESTILOS GLOBAIS
+   ====================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--fundo-preto);
+  color: var(--texto-claro);
+  line-height: 1.6;
+}
+
+/* ======================================
+   HEADER
+   ====================================== */
+header {
+  background: linear-gradient(135deg, var(--roxo) 0%, #8B5CF6 100%);
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(168, 85, 247, 0.3);
+}
+
+header table {
+  border: none !important;
+  background-color: transparent;
+}
+
+header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 5px;
+}
+
+header p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.3s ease;
+  margin: 0 8px;
+}
+
+header nav a:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+/* ======================================
+   MAIN
+   ====================================== */
+main {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: var(--preto);
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  border-left: 4px solid var(--roxo);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+section h2 {
+  color: var(--roxo);
+  font-size: 22px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ======================================
+   FORMULÁRIOS E INPUTS
+   ====================================== */
+input, select, button {
+  padding: 10px 15px;
+  border: 2px solid var(--roxo);
+  border-radius: 6px;
+  background-color: var(--fundo-preto);
+  color: var(--texto-claro);
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+  outline: none;
+  background-color: rgba(168, 85, 247, 0.1);
+  box-shadow: 0 0 8px rgba(168, 85, 247, 0.5);
+}
+
+input::placeholder {
+  color: var(--borda);
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--cinza-claro);
+  font-weight: 600;
+}
+
+/* Adicionar estilos para inputs e selects em linhas (formulários de entrada) */
+table input,
+table select {
+  width: 100%;
+  margin-top: 5px;
+  padding: 8px 12px;
+}
+
+/* Melhorar aparência do select para quantidade de itens */
+#quantidade-exibida {
+  min-width: 150px;
+  padding: 10px 15px;
+}
+
+/* ======================================
+   TABELAS
+   ====================================== */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 20px;
+}
+
+table thead tr {
+  background-color: var(--roxo);
+}
+
+table thead th {
+  padding: 15px;
+  text-align: left;
+  color: white;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+table tbody tr {
+  border-bottom: 1px solid var(--borda);
+  transition: background-color 0.3s ease;
+}
+
+table tbody tr:hover {
+  background-color: rgba(168, 85, 247, 0.1);
+}
+
+table tbody td {
+  padding: 15px;
+  color: var(--texto-claro);
+}
+
+/* ======================================
+   IMAGENS COM EFEITO HOVER
+   ====================================== */
+img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 8px;
+  display: block;
+}
+
+img:hover {
+  transform: scale(1.3);
+  box-shadow: 0 8px 20px rgba(168, 85, 247, 0.4);
+}
+
+/* ======================================
+   BOTÕES
+   ====================================== */
+button {
+  background-color: var(--roxo);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  margin-right: 8px;
+}
+
+button:hover {
+  background-color: #9333EA;
+  box-shadow: 0 4px 12px rgba(168, 85, 247, 0.4);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+#btnAtualizar, #operacao, #btnAddProduto {
+  display: inline-block;
+  margin-top: 15px;
+}
+
+/* ======================================
+   FOOTER
+   ====================================== */
+footer {
+  background-color: var(--roxo);
+  color: white;
+  padding: 10px 20px;
+  /* reduced vertical padding from 20px to 10px to decrease background size */
+  text-align: center;
+  margin-top: 50px;
+}
+
+footer table {
+  border: none !important;
+  background-color: transparent;
+}
+
+footer p {
+  margin: 5px 0;
+  /* reduced margin from 8px to 5px */
+  font-size: 14px;
+}
+
+footer strong {
+  color: var(--cinza-claro);
+}
+
+footer small {
+  display: block;
+  margin-top: 8px;
+  /* reduced margin-top from 15px to 8px */
+  opacity: 0.8;
+}
+
+/* ======================================
+   RESULTADO E MENSAGENS
+   ====================================== */
+#resultado {
+  padding: 15px;
+  margin-top: 15px;
+  background-color: rgba(168, 85, 247, 0.15);
+  border-left: 4px solid var(--roxo);
+  border-radius: 4px;
+  color: var(--cinza-claro);
+}
+
+/* ======================================
+   QUEBRA DE LINHA
+   ====================================== */
+hr {
+  border: none;
+  border-top: 2px solid var(--roxo);
+  opacity: 0.3;
+  margin: 30px 0;
+}
+
+/* ======================================
+   RESPONSIVIDADE
+   ====================================== */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 20px;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  table thead th, table tbody td {
+    padding: 10px;
+  }
+
+  img {
+    width: 60px !important;
+    height: 60px !important;
+  }
+
+  button {
+    padding: 8px 12px;
+    font-size: 11px;
+    margin-right: 4px;
+  }
+}
